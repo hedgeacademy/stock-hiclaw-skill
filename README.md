@@ -25,6 +25,12 @@ For strategy discussion or collaboration, connect on WeChat: `chenxinyi_g`.
   <img src="assets/wechat-xinyi-chen.jpg" alt="WeChat QR code for Xinyi Chen" width="260">
 </p>
 
+## Contributors
+
+See [`AUTHORS.md`](AUTHORS.md) for creator and contributor roles.
+
+The project includes a student research contributor track for methodology writing, multilingual strategy documentation, and public research notes. Student contributors should make their own GitHub commits or pull requests so their work is visible and verifiable.
+
 ## Language Files
 
 | Language | File |
@@ -92,6 +98,12 @@ The stock market involves risk. Strategy signals may fail. Any buy, sell, holdin
 <p>
   <img src="assets/wechat-xinyi-chen.jpg" alt="陈歆怡微信二维码" width="260">
 </p>
+
+## 贡献者
+
+作者和贡献者角色见 [`AUTHORS.md`](AUTHORS.md)。
+
+本项目为学生研究贡献者保留真实参与路径，适合参与策略方法说明、多语言策略文档和公开研究笔记。学生贡献者应使用自己的 GitHub 账号提交 commit 或 pull request，方便后续申请材料核验。
 
 ## 严选超级潜力股
 
